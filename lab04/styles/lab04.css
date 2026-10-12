@@ -6,6 +6,7 @@ last modified: 10 Oct 2026
 description: lab04.html
 */
 
+/* --- Universal and Element Selectors --- */
  * {
      font-family: calibri, sans-serif;
      color: #2F4F4F;
@@ -23,6 +24,7 @@ h2 {
     font-weight: bold;
 }
 
+/* --- Group Selectors --- */
 aside,
 footer {
     font-style: italic;
@@ -36,6 +38,7 @@ table, th, td{
     border: 1px solid black;
 }
 
+/* --- ID Selectors --- */
 #images {
     text-align: center;
 }
@@ -44,6 +47,7 @@ table, th, td{
     color: red;
 }
 
+/* --- Class Selectors --- */
 .special {
     color: darkorange;
     font-weight: bold;
@@ -53,6 +57,7 @@ table, th, td{
     text-align: right;
 }
 
+/* --- Contextual Selectors --- */
 nav a {
     text-decoration: none;
     padding: 0.2em 0.6em;
@@ -63,6 +68,7 @@ ol ul {
     list-style-type: square;
 }
 
+/* --- Pseudo-Classes & Hover Effects --- */
 aside:hover {
     display: none;
 }
