@@ -1,0 +1,79 @@
+/*
+filename: lab04.css    
+author: Pham Phuong Nguyen
+created: 24 Oct 2026 
+last modified: 24 Oct 2026 
+description: lab05.html
+*/
+
+/* --- Universal and Element Selectors --- */
+ * {
+     font-family: calibri, sans-serif;
+     color: #2F4F4F;
+}
+
+h1 {
+    color: purple;
+    font-size: 2em;
+    font-weight: bold;
+}
+
+h2 {
+    color: rgb(0, 128, 128);
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+/* --- Group Selectors --- */
+aside,
+footer {
+    font-style: italic;
+}
+
+h1, h2, h3 {
+    font-family: Arial, sans-serif;
+}
+
+table, th, td{
+    border: 1px solid black;
+}
+
+/* --- ID Selectors --- */
+#images {
+    text-align: center;
+}
+
+#special-heading {
+    color: #b30000;
+}
+
+/* --- Class Selectors --- */
+.special {
+    color: #994d00;
+    font-weight: bold;
+}
+
+.month {
+    text-align: right;
+}
+
+/* --- Contextual Selectors --- */
+nav a {
+    text-decoration: none;
+    padding: 0.2em 0.6em;
+    border: 4px solid #ccc;
+}
+
+ol ul {
+    list-style-type: square;
+}
+
+/* --- Pseudo-Classes & Hover Effects --- */
+aside:hover {
+    display: none;
+}
+
+nav a:hover {
+    border-color: darkblue;
+    background-color: lightblue;
+}
